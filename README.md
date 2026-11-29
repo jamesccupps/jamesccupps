@@ -26,6 +26,10 @@
 - 🛡️ **[NetSentinel](https://github.com/jamesccupps/NetSentinel)**: network monitor and intrusion detection for Windows. Process attribution, SNI and JA3/JA4 fingerprints, ML anomaly and beaconing detection. [Website](https://jamesccupps.github.io/NetSentinel/) · [Download](https://github.com/jamesccupps/NetSentinel/releases/latest)
 - 💡 **[Light Beam](https://github.com/jamesccupps/Light-Beam)**: self-hosted messenger for your own devices over Tailscale. Text and files of any size, phone notifications on your PC, a family chat. No accounts, no cloud. [Website](https://jamesccupps.github.io/Light-Beam/)
 
+### AI Tools
+
+- 🔎 **[Driftwatch](https://github.com/jamesccupps/Driftwatch)**: checks the work AI coding agents did for you for changes they didn't tell you about: rules they made up, things they dropped on "policy" grounds, instructions they overrode, weakened tests. Lists every refusal and safety flag. Reads git history, Claude Code sessions and claude.ai chats on your PC. [Website](https://jamesccupps.github.io/Driftwatch/) · [Download](https://github.com/jamesccupps/Driftwatch/releases/latest)
+
 ### Hardware and Other Projects
 
 - 🖨️ **[CTP500 Print Server](https://github.com/jamesccupps/CTP500-Print-Server)**: Raspberry Pi print server, web app and instant camera for the CTP500 Bluetooth thermal printer.

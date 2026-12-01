@@ -32,6 +32,7 @@
 
 ### Hardware and Other Projects
 
+- 🌦️ **[LocalCast](https://jamesccupps.github.io/weather/)**: hyperlocal weather forecast from one Tempest weather station. It learns where the big weather models go wrong at that spot, corrects them, and shows its own numbers only where they have proven better, checked against the station every hour. [Live forecast](https://jamesccupps.github.io/weather/)
 - 🖨️ **[CTP500 Print Server](https://github.com/jamesccupps/CTP500-Print-Server)**: Raspberry Pi print server, web app and instant camera for the CTP500 Bluetooth thermal printer.
 - 🎹 **[MPK Macro Studio](https://github.com/jamesccupps/mpk-mini-iv-tools)**: turns an Akai MPK mini IV into a Windows macro controller, with its SysEx protocol reverse-engineered and [documented](https://github.com/jamesccupps/mpk-mini-iv-tools/blob/main/PROTOCOL.md).
 - 🐟 **[Synapse Reef](https://github.com/jamesccupps/Reef)**: a neuroevolution lake in the browser. Eight fish species with recurrent neural-net brains evolve to forage, school, hunt and breed. [Live demo](https://jamesccupps.github.io/Reef/) · [Working paper](https://jamesccupps.github.io/Reef/paper/)

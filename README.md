@@ -24,6 +24,7 @@
 
 - 📡 **[PingerPlot](https://github.com/jamesccupps/PingerPlot)**: continuous traceroute like mtr or WinMTR. Per-hop loss, latency, jitter and MOS over time, with alerts. Windows and Linux. [Website](https://jamesccupps.github.io/PingerPlot/) · [Download](https://github.com/jamesccupps/PingerPlot/releases/latest)
 - 🛡️ **[NetSentinel](https://github.com/jamesccupps/NetSentinel)**: network monitor and intrusion detection for Windows. Process attribution, SNI and JA3/JA4 fingerprints, ML anomaly and beaconing detection. [Website](https://jamesccupps.github.io/NetSentinel/) · [Download](https://github.com/jamesccupps/NetSentinel/releases/latest)
+- 🎯 **[ScopeLab](https://github.com/jamesccupps/ScopeLab)**: your own AI security lab. Local or cloud AI models use Kali tools, Ghidra, a sandbox VM and a workbench, only against the targets you allow, with every step in an audit log. Recommends local models for your graphics card. One-click install, Windows and Linux. [Website](https://jamesccupps.github.io/ScopeLab/) · [Download](https://github.com/jamesccupps/ScopeLab/releases/latest)
 - 💡 **[Light Beam](https://github.com/jamesccupps/Light-Beam)**: self-hosted messenger for your own devices over Tailscale. Text and files of any size, phone notifications on your PC, a family chat. No accounts, no cloud. [Website](https://jamesccupps.github.io/Light-Beam/)
 
 ### AI Tools

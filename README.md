@@ -1,4 +1,4 @@
-🌐 [jamesccupps.github.io](https://jamesccupps.github.io/) · 📱 [AllCalc on Google Play](https://play.google.com/store/apps/details?id=com.hvaccalc) · 🪣 [Install my Windows apps with Scoop](https://github.com/jamesccupps/scoop-bucket) · 📧 jamesccupps@proton.me
+🌐 [jamesccupps.github.io](https://jamesccupps.github.io/) · ✍️ [Blog](https://jamesccupps.github.io/blog/) · 📱 [AllCalc on Google Play](https://play.google.com/store/apps/details?id=com.hvaccalc) · 🪣 [Install my Windows apps with Scoop](https://github.com/jamesccupps/scoop-bucket) · 📧 jamesccupps@proton.me
 
 ### Building Automation and HVAC
 
